@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900">
+<rect x="0" y="0" width="960" height="900" fill="white"/>
+<rect x="0" y="0" width="960" height="40" fill="#126860"/>
+<text x="44" y="27" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="white">SYNTHETIC SAMPLE   /   NOT FOR PAYMENT</text>
+<text x="916" y="27" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" fill="white">INR</text>
+<text x="44" y="103" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#126860">TAX INVOICE</text>
+<text x="916" y="99" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#172e43">Date    02/02/2026</text>
+<rect x="44" y="128" width="872" height="2" fill="#126860"/>
+<text x="44" y="170" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#126860">SUPPLIER</text>
+<text x="44" y="202" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#172e43">Sample Grid Systems</text>
+<text x="44" y="233" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">GSTIN   00DEMOX4101Q1Z!</text>
+<text x="512" y="170" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#126860">BILL TO</text>
+<text x="512" y="202" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#172e43">Sample Atlas Labs</text>
+<text x="512" y="233" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">GSTIN   00MOCKX8111P1Z!</text>
+<text x="44" y="296" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#126860">Invoice no.   IO1-O0I-0048</text>
+<text x="512" y="296" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#126860">PO ref.   PO-9033</text>
+<rect x="44" y="334" width="872" height="52" fill="#126860"/>
+<text x="62" y="368" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="white">Service</text>
+<text x="480" y="368" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="white">Qty</text>
+<text x="680" y="368" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="white">Unit price</text>
+<text x="898" y="368" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="white">Amount</text>
+<text x="62" y="424" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">Data processing / batch</text>
+<text x="480" y="424" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">4</text>
+<text x="680" y="424" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">610.00</text>
+<text x="898" y="424" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">2,440.00</text>
+<rect x="44" y="442" width="872" height="1" fill="#cbd5db"/>
+<text x="62" y="480" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">Validation / run</text>
+<text x="480" y="480" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">3</text>
+<text x="680" y="480" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">273.00</text>
+<text x="898" y="480" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">819.00</text>
+<rect x="44" y="498" width="872" height="1" fill="#cbd5db"/>
+<text x="62" y="536" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">Archive / month</text>
+<text x="480" y="536" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">1</text>
+<text x="680" y="536" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">197.00</text>
+<text x="898" y="536" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">197.00</text>
+<rect x="44" y="554" width="872" height="1" fill="#cbd5db"/>
+<text x="500" y="606" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">Subtotal</text>
+<text x="898" y="606" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">3,456.00</text>
+<text x="500" y="648" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">CGST 9%</text>
+<text x="898" y="648" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">311.04</text>
+<text x="500" y="690" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#172e43">SGST 9%</text>
+<text x="898" y="690" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="end" fill="#172e43">311.04</text>
+<rect x="484" y="716" width="430" height="64" fill="#edf2f5"/>
+<text x="500" y="757" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#126860">Total INR</text>
+<text x="898" y="757" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#126860">4,078.08</text>
+<rect x="44" y="814" width="872" height="1" fill="#126860"/>
+<text x="44" y="856" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#172e43">Fictional parties and invalid GST identifiers. For extraction tests only.</text>
+</svg>
